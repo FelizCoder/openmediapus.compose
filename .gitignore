@@ -1,0 +1,3 @@
+*.env
+#  Do not track subfolders containing persistent data, such as databases
+*/*/
